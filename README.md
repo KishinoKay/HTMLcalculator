@@ -35,4 +35,4 @@
 
 ## メンバー
 
-* **[あなたの名前]** (`@KishinoKay`)
+* **[Kishino]** `@KishinoKay`
