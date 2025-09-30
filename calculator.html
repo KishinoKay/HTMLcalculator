@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <h1>電卓</h1>
+    <div>
+        <input type="text" id = "monitor" disabled>
+        <br>
+        <button onclick="clean()">C</button>
+        <br>
+        <button onclick="bupush('7')">7</button>
+        <button onclick="bupush('8')">8</button>
+        <button onclick="bupush('9')">9</button>
+        <button onclick="bupush('/')">/</button>
+        <br>
+        <button onclick="bupush('4')">4</button>
+        <button onclick="bupush('5')">5</button>
+        <button onclick="bupush('6')">6</button>
+        <button onclick="bupush('*')">x</button>
+        <br>
+        <button onclick="bupush('1')">1</button>
+        <button onclick="bupush('2')">2</button>
+        <button onclick="bupush('3')">3</button>
+        <button onclick="bupush('-')">-</button>
+        <br>
+        <button onclick="bupush('0')">0</button>
+        <button onclick="bupush('.')">.</button>
+        <button onclick="keisan()">=</button>
+        <button onclick="bupush('+')">+</button>
+        <h1>IT IS 履歴</h1>
+        <div id="calculator">
+            <ul id="history">
+            </ul>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
